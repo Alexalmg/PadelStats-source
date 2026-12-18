@@ -2,7 +2,6 @@
   "name": "PadelStats",
   "identifier": "com.alex.padelstats.source",
   "subtitle": "Estadísticas de pádel con Apple Watch",
-  "description": "Source de SideStore con la demo PadelStats.",
   "iconURL": "https://raw.githubusercontent.com/Alexalmg/PadelStats-source/main/icon.png",
   "website": "https://github.com/Alexalmg/PadelStats-source",
   "tintColor": "#1F7A4C",
@@ -16,18 +15,22 @@
       "iconURL": "https://raw.githubusercontent.com/Alexalmg/PadelStats-source/main/icon.png",
       "tintColor": "#1F7A4C",
       "category": "utilities",
-      "screenshots": [],
       "versions": [
         {
           "version": "0.1.0",
           "buildVersion": "1",
-          "date": "2026-12-18",
+          "date": "2026-12-18T10:53:43Z",
           "localizedDescription": "Primera versión de la demo.",
           "downloadURL": "https://github.com/Alexalmg/PadelStats-source/releases/download/v0.1.0/PadelStats.ipa",
           "size": 269026,
           "minOSVersion": "17.0"
         }
       ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-18T10:53:43Z",
+      "versionDescription": "Primera versión de la demo.",
+      "downloadURL": "https://github.com/Alexalmg/PadelStats-source/releases/download/v0.1.0/PadelStats.ipa",
+      "size": 269026,
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
