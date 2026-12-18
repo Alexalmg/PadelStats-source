@@ -1,0 +1,38 @@
+{
+  "name": "PadelStats",
+  "identifier": "com.alex.padelstats.source",
+  "subtitle": "Estadísticas de pádel con Apple Watch",
+  "description": "Source de SideStore con la demo PadelStats.",
+  "iconURL": "https://raw.githubusercontent.com/Alexalmg/PadelStats-source/main/icon.png",
+  "website": "https://github.com/Alexalmg/PadelStats-source",
+  "tintColor": "#1F7A4C",
+  "apps": [
+    {
+      "name": "PadelStats",
+      "bundleIdentifier": "com.alex.padelstats",
+      "developerName": "Alexalmg",
+      "subtitle": "Golpes, velocidad y marcador desde el reloj",
+      "localizedDescription": "Demo que convierte el Apple Watch en un sensor de pádel: detecta y clasifica cada golpe, estima la velocidad de la pala y de la bola, registra pulso, calorías y marcador, y envía el partido al iPhone.\n\nLa app de iPhone recibe y muestra los partidos. La app del reloj va dentro de la IPA, pero SideStore puede no instalarla en el Apple Watch.",
+      "iconURL": "https://raw.githubusercontent.com/Alexalmg/PadelStats-source/main/icon.png",
+      "tintColor": "#1F7A4C",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-18",
+          "localizedDescription": "Primera versión de la demo.",
+          "downloadURL": "https://github.com/Alexalmg/PadelStats-source/releases/download/v0.1.0/PadelStats.ipa",
+          "size": 269026,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
